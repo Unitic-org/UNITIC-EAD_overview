@@ -1,2 +1,7 @@
-# UNITIC-EAD_overview
-Documentação essencial sobre nossa plataforma de ensino a distância "UNITIC EAD"
+# UNITIC EAD
+> Overview
+
+
+Este repositório destina-se a informações técnicas (de desenvolvimento) de nossos produtos
+
+- Conheça-os [aqui](https://unitic.site/produtos)
